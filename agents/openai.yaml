@@ -1,0 +1,4 @@
+interface:
+  display_name: "美赛 C 题建模与论文"
+  short_description: "多轮建模、反证与复验，输出黑白三线表论文、代码和中文讲解"
+  default_prompt: "请用 $mcm-c 分析所附 C 题和数据，多轮比较、反证并复验，生成黑白学术论文、中文对照和实验记录。"
