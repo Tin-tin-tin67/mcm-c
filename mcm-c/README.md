@@ -2,6 +2,10 @@
 
 适合准备 2027 MCM Problem C 的队伍。中文协作，英文写作。它是 Codex Skill，需要在支持技能的环境中运行。附带的两个 Python 脚本可以独立运行。
 
+## 第二版改动
+
+2026 C 题回放暴露了三个问题。新增 [逆问题与规则回放](references/inverse.md)，区分重建与预测、检查先验是否改变结论。新增份额校验工具，运行 python scripts/check_shares.py votes.csv --group season week --expected 2777，默认字段 id、share、p05、p95，可通过 --help 修改。只有组内所有类别份额应合计为 1 时才用。导出器支持独立一行的 <!-- page --> 分页标记，只复制明确引用的同级图片，优化 Word 表格和双语排版。只对可信 Markdown 运行。公开版不含模拟比赛源数据和论文。
+
 ## 第一次使用
 
 下载仓库并解压，在含 SKILL.md 的目录打开 PowerShell。若已安装同名技能，先比较版本，避免覆盖本地修改。
@@ -47,3 +51,4 @@ python -m venv .venv
 ## 许可
 
 原创仓库内容采用 [MIT](LICENSE)。第三方资料和软件各自适用其原许可。本项目与 COMAP 无隶属关系。
+
