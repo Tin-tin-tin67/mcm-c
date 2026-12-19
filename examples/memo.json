@@ -1,0 +1,42 @@
+{
+  "title": "MEMORANDUM",
+  "fields": [
+    [
+      "To",
+      "Executive Producers, Dancing with the Stars"
+    ],
+    [
+      "From",
+      "Team # 0000000   /   Practice study"
+    ],
+    [
+      "Subject",
+      "A voting rule viewers can check before the show"
+    ]
+  ],
+  "sections": [
+    [
+      "Publish the tie rule before voting opens",
+      "Add the two ranks. If the sums tie, let the higher audience vote decide. Keep the final free of overrides. In our simulations, changing between ranks and percentages changed the departing group in 26% of elimination weeks. The size of a fan lead matters only under percentages."
+    ],
+    [
+      "Keep the audience’s vote in the result",
+      "A routine judges’ save would change 31% of single exits under ranks if judges always removed the lower panel scorer. The average fan loss would rise from 8.5 to 18.5 percentile points. We would reserve any such vote for special episodes announced in advance."
+    ],
+    [
+      "Run a private tally for one season",
+      "For each couple take its better rank, then flag the weakest of those ranks for elimination. In the final, reward the best weaker rank. This reduced the larger objection by 1.2 points but cost fans 1.1 points. Set a fan-loss limit before the pilot. Check it against actual ballots before changing the live format."
+    ]
+  ],
+  "footer": "Reconstructed shares are estimates. Keep individual ballots private.",
+  "stats": [
+    [
+      "26.0%",
+      "Exit sets changed"
+    ],
+    [
+      "10.25%",
+      "Winners changed"
+    ]
+  ]
+}

@@ -2,13 +2,23 @@
 
 适合准备 2027 MCM Problem C 的队伍。中文协作，英文写作。它是 Codex Skill，需要在支持技能的环境中运行。附带的 Python 脚本可以独立运行。
 
-## 第三版 · 多轮求解与黑白学术排版
+## 第四版 · 按模型写作，统一图表设计
 
-完整任务默认读 [多轮工作流程](references/iteration.md)。先写清怎样判定失败，再用基线、两轮有实质区别的改进或反证、消融、冻结方案和独立检验反复修订。保留负结果和实验记录。举例使用
+完整任务默认走 [多轮验证](references/iteration.md)，用 [论文结构和绘图规范](references/presentation.md) 管理排版。英文正文及图用 Times New Roman，页眉显示队号和页码。纯表格三线，插图海军蓝、青绿、铜橙。目录、插图备忘录与连续公式编号已在双语论文上测试。
 
-> $mcm-c 分析这份题目和附件，自主多轮验证，把最初的主张、哪些证据改变了它、最后的适用范围写进记录。用黑白图、衬线字体、三线表输出中英文稿和复现材料。
+> $mcm-c 请按模型分章，多轮验证后输出中英文论文、独立点线目录、连续编号公式、主题化备忘录与实验记录。保留真正改变结论的反例。
 
-学术导出脚本默认使用黑白版式，彩色图会做灰度转换。原图应使用不同线型与标记，避免转换后曲线混淆。建议安装 Times New Roman 与宋体。导出器只对可信的同级 Markdown、PNG 与 JPEG 工作。三线表使用标准 Markdown 管道表且必须有表头。表题单独写在表前。输出目录必须为空。文件更新时完整替换同名技能前先备份本地改动。
+PowerShell 示例（训练队号按需替换）
+
+```powershell
+$env:MCM_TEAM="0000000"
+python scripts/memo.py examples/memo.json memo.png
+python scripts/export.py examples/summary.md build/summary
+```
+
+导出器仅接收可信的 Markdown 和同级图片。备忘录示例使用演出主题，图片中的队号来自 JSON，记得同步修改。Word 目录是排版快照，重排后需核对。LaTeX 建议 XeLaTeX 编译两次，使用 Times New Roman、Cambria Math，中文需要宋体。PDF 由 Typst 生成。
+
+设计时参考 [Math Modeling Skill](https://github.com/XiaoMaColtAI/math-modeling-skill) 的分析、代码、写作分阶段核验，以及 [Vivid Illustration Skill](https://github.com/yjz211/vivid-illustration-skill) 的统计图和结构图分类。项目未打包这两个仓库的代码、模板或资产。
 
 ## 第二版改动
 
@@ -59,4 +69,3 @@ python -m venv .venv
 ## 许可
 
 原创仓库内容采用 [MIT](LICENSE)。第三方资料和软件各自适用其原许可。本项目与 COMAP 无隶属关系。
-

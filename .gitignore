@@ -1,0 +1,15 @@
+*
+!.gitignore
+!README.md
+!SKILL.md
+!LICENSE
+!requirements.txt
+!agents/
+!agents/openai.yaml
+!references/
+!references/*.md
+!scripts/
+!scripts/*.py
+!examples/
+!examples/*.md
+!examples/*.json

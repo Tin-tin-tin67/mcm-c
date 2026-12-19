@@ -2,7 +2,7 @@
 |:--------------:|:----------------------------:|:-------------------:|
 | C | Wimbledon · Point forecasting | Practice only |
 
-# Does recent form improve a serve-only forecast?
+# Recent Form and Serve Advantage in Point Forecasting
 
 **Summary**
 
