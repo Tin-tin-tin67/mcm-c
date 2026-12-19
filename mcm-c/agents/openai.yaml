@@ -1,0 +1,4 @@
+interface:
+  display_name: "美赛 C 题建模与论文"
+  short_description: "从历年方法检索到 Python 验证、科研绘图、英文写作和中文讲解"
+  default_prompt: "请用 $mcm-c 分析所附 C 题和数据，比较基线与改进方案，运行验证并生成英文论文草稿和中文讲解。"
